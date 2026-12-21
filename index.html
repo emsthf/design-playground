@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko" data-type="product" data-motion="live">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="site-kind" content="other">
+  <meta name="page-type" content="product">
+  <meta name="theme-color" content="#24160f">
+  <title>ORVÉE 오르베 — Eau de Parfum</title>
+  <meta name="description" content="샌들우드, 무화과, 장미에서 출발한 오르베의 세 가지 오 드 퍼퓸을 만나보세요.">
+  <meta property="og:title" content="ORVÉE — Eau de Parfum">
+  <meta property="og:description" content="오르베의 세 가지 향. 상탈 베일, 피그 브륌, 로즈 상드르.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/santal.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preload" href="images/santal.webp" as="image">
+  <link rel="stylesheet" href="assets/motion/motion.css">
+  <link rel="stylesheet" href="assets/moments/picture-develops/moment.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script defer src="app.js"></script>
+  <script type="module">
+    if (location.protocol !== 'file:') {
+      import('./assets/motion/motion.js')
+      import('./assets/moments/moments.js')
+    } else document.documentElement.classList.add('m-enter-done')
+  </script>
+</head>
+<body>
+  <a class="skip" href="#collection">컬렉션 바로가기</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 32 16"><path d="M1 8h29m-7-7 7 7-7 7"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7.5h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
+  </svg>
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <button class="menu-button label" aria-label="메뉴" aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">
+        <svg viewBox="0 0 28 16" aria-hidden="true"><path d="M1 4h26M1 12h26"/></svg>
+        <span>Menu</span>
+      </button>
+      <a href="#top" class="wordmark" lang="fr" aria-label="오르베 처음으로">ORVÉE</a>
+      <button class="bag-button label" aria-haspopup="dialog" aria-controls="panel">
+        <span>Bag (<span class="count">0</span>)</span>
+        <svg aria-hidden="true"><use href="#bag"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section id="top" class="hero hero--product" data-enter aria-labelledby="hero-h">
+      <div class="hero__stage" aria-hidden="true">
+        <img class="active" src="images/santal.webp" width="1672" height="941" fetchpriority="high" alt="">
+        <img src="images/figue.webp" width="1672" height="941" alt="">
+        <img src="images/rose.webp" width="1672" height="941" alt="">
+      </div>
+      <div class="wrap hero-wrap">
+        <div class="intro hero-text">
+          <div aria-live="polite" aria-atomic="true" id="story">
+            <h1 id="hero-h" data-enter-whole lang="fr">
+              <span class="label edition"><span id="edition">N° 01</span><i></i>Eau de Parfum</span>
+              <span class="fragrance">Santal <em>Veil</em></span>
+            </h1>
+            <p class="lead">햇살에 데워진 샌들우드의 부드러운 결 위로<br>포근한 머스크가 얇게 내려앉습니다.</p>
+          </div>
+          <button class="discover btn" aria-haspopup="dialog">향 살펴보기 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div class="controls">
+          <div class="paging">
+            <button class="circle prev" aria-label="이전 향"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button class="circle next" aria-label="다음 향"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <div class="progress" aria-hidden="true"><span id="index">01</span><i></i><span>03</span></div>
+          </div>
+          <a href="#collection" class="scroll label" aria-label="아래 컬렉션으로 이동">Scroll<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <div class="samples" role="group" aria-label="향 선택">
+            <button aria-label="상탈 베일" aria-pressed="true"><span class="texture"></span></button>
+            <button aria-label="피그 브륌" aria-pressed="false"><span class="texture"></span></button>
+            <button aria-label="로즈 상드르" aria-pressed="false"><span class="texture"></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="collection" aria-labelledby="collection-h">
+      <div class="wrap">
+        <h2 id="collection-h" lang="en">The <em>Collection</em></h2>
+        <div class="catalog">
+          <div class="frame" data-moment="picture-develops" data-moment-opts='{"look":"film"}'>
+            <img src="images/santal-note.webp" width="720" height="720" loading="lazy" alt="샌들우드">
+          </div>
+          <div id="scents"></div>
+        </div>
+        <footer>
+          <a href="#top" class="wordmark" aria-label="오르베 처음으로">ORVÉE</a>
+          <button class="bag-button label"><span>Bag (<span class="count">0</span>)</span></button>
+          <a href="#top" class="label">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="sheet">
+      <div class="sheet-top">
+        <h2 id="panel-title" class="label"></h2>
+        <button id="close" autofocus aria-label="닫기"><svg aria-hidden="true"><use href="#x"/></svg></button>
+      </div>
+      <div id="content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
