@@ -80,6 +80,26 @@ npm ci
 npm run dev
 ```
 
+## 05 · STILL 스틸
+
+숲과 바다, 한옥을 주제로 고른 국내 스테이 일곱 곳을 둘러보는 숙소 예약 서비스입니다. 사진에서 바로 숙소를 열거나, 여행 일정에 맞는 곳을 지도와 목록에서 비교할 수 있습니다.
+
+[![평창의 숲과 수영장을 배경으로 한 STILL의 숙소 검색 화면](projects/05-still/preview/desktop.jpg)](projects/05-still/README.md)
+
+[화면과 조작](projects/05-still/README.md#화면과-조작) · [제작 스킬과 기술](projects/05-still/README.md#사용한-스킬과-기술) · [이미지 프롬프트](projects/05-still/IMAGE-PROMPTS.md) · [소스 코드](projects/05-still/)
+
+React와 Vite로 구현했습니다. 숙박일과 인원에 따라 요금을 계산하고, 위시리스트와 시연 예약은 브라우저에 저장합니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [STILL 미리보기](http://127.0.0.1:5177/)를 엽니다. 포트를 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/05-still
+npm ci
+npm run dev
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
