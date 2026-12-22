@@ -60,6 +60,26 @@ npm ci
 npm run dev
 ```
 
+## 04 · OFFGRID 오프그리드
+
+형광색 공연 전단지에 흑백 사진과 손글씨를 겹친 가상의 음악 페스티벌입니다. 비트에 맞춰 움직이는 포스터에서 열두 팀의 공연을 살펴보고, 나만의 시간표와 기념 티켓을 만들 수 있습니다.
+
+[![형광 라임과 핑크색, 흑백 보컬리스트 사진을 조합한 OFFGRID 포스터](projects/04-offgrid/preview/desktop.jpg)](projects/04-offgrid/README.md)
+
+[화면과 조작](projects/04-offgrid/README.md#화면과-조작) · [제작 스킬과 기술](projects/04-offgrid/README.md#사용한-스킬과-기술) · [이미지 프롬프트](projects/04-offgrid/IMAGE-PROMPTS.md) · [소스 코드](projects/04-offgrid/)
+
+JavaScript, SVG, Canvas, Web Audio로 구현했습니다. 공연 시간이 겹치면 두 일정을 비교해 고를 수 있고, 선택한 공연은 캘린더 파일로 저장할 수 있습니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행하고 [OFFGRID 미리보기](http://127.0.0.1:5176/)를 엽니다. 포트가 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/04-offgrid
+npm ci
+npm run dev
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
