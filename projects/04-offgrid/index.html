@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ceff23" />
+    <meta
+      name="description"
+      content="2027년 9월 11–12일, 서울 난지한강공원. OFFGRID 뮤직 페스티벌의 아티스트를 만나고 내 시간표를 만들어 보세요. 가상 페스티벌 디자인 프로젝트입니다."
+    />
+    <title>OFFGRID® — Seoul Music Festival 2027</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" href="./vocal.webp" as="image" />
+  </head>
+  <body>
+    <a class="skip" href="#lineup">라인업으로 바로가기</a>
+    <header>
+      <a class="brand" href="#top" aria-label="OFFGRID 처음으로"
+        ><img src="./mark.svg" alt="" /><span>OFFGRID<sup>®</sup></span></a
+      >
+      <nav id="nav" aria-label="주 메뉴">
+        <a href="#lineup">LINEUP</a><a href="#timetable">TIMETABLE</a><a href="#info">INFO</a
+        ><button class="my" data-my><i data-icon="star"></i> MY GRID <b data-count>0</b></button>
+      </nav>
+      <div class="controls">
+        <button class="sound" aria-label="페스티벌 비트" aria-pressed="false">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span
+          ><span>SOUND <b>OFF</b></span>
+        </button>
+        <button class="buy" data-tickets>GET TICKETS <i data-icon="ne"></i></button>
+        <button
+          id="menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="메뉴"
+          data-icon="menu"
+        ></button>
+      </div>
+    </header>
+    <main id="top">
+      <section id="poster" aria-label="2027 서울 오프그리드 뮤직 페스티벌">
+        <h1><img src="./type.svg" alt="OFFGRID" draggable="false" /></h1>
+        <div class="tag" aria-label="Music festival">
+          Music Festival
+          <svg viewBox="0 0 353 29" aria-hidden="true">
+            <path d="M4 24Q89 0 348 7Q203 7 74 26Q138 15 238 9Q107 16 4 24Z" />
+          </svg>
+        </div>
+        <div class="starburst" aria-label="Seoul 2027">
+          <svg viewBox="0 0 202 198" aria-hidden="true">
+            <path
+              d="m100 0 12 26 20-22 4 29 25-14-5 28 29-5-14 25 29 5-21 19 23 14-27 12 17 24-30 2 8 27-28-9-1 29-22-18-10 26-15-24-18 23-6-28-26 15 5-29-29 6 14-26-29-4 22-19L0 99l27-13L8 65l29-3-8-29 27 10V13l22 19Z"
+            /></svg
+          ><span>SEOUL<br />2027</span>
+        </div>
+        <div class="performer">
+          <img
+            class="vocal"
+            src="./vocal.webp"
+            alt="마이크를 쥐고 무대에서 노래하는 오프그리드의 헤드라이너, 유라 노이즈"
+            draggable="false"
+            fetchpriority="high"
+          />
+        </div>
+        <svg class="noise-lines" viewBox="0 0 145 139" aria-hidden="true">
+          <path
+            d="m25 44 12 74-28-47 7 68L0 53l21 23-8-50ZM48 23l19 54L68 1l13 15-8 89-36-74Zm47 23 8 11 42-28-39 12 21-40-39 37 29-7Z"
+          />
+        </svg>
+        <div class="details">
+          <div class="dates">
+            <time datetime="2027-09-11">09.11</time><span>SAT</span><i></i
+            ><time datetime="2027-09-12">12</time><span>SUN</span>
+          </div>
+          <div class="place"><i data-icon="pin"></i>서울 난지한강공원</div>
+          <a href="#lineup" class="cta">EXPLORE LINEUP <i data-icon="down"></i></a>
+        </div>
+        <svg class="scribble" viewBox="0 0 192 200" aria-hidden="true">
+          <path
+            d="M17 73C39 16 138-10 169 47s-4 122-65 130C36 189-5 128 29 68c20-36 74-63 115-41M70 60l19 25m-24 0 26-29m31 2 17 19m-21 3 23-29M50 118q56 58 102-19m-10-2 13-2 4 11M44 126l10-17"
+          />
+        </svg>
+        <canvas id="paper" aria-hidden="true"></canvas>
+      </section>
+      <div class="ticker">
+        <div class="tape" aria-hidden="true"></div>
+        <button class="pause" aria-label="아티스트 띠 멈추기" data-icon="pause"></button>
+      </div>
+      <section id="lineup" class="section">
+        <div class="section-head">
+          <h2>LINEUP<span>12</span></h2>
+          <div id="days" class="switch" role="group" aria-label="라인업 날짜">
+            <button data-day="all" aria-pressed="true">ALL</button
+            ><button data-day="0" aria-pressed="false">09.11 SAT</button
+            ><button data-day="1" aria-pressed="false">09.12 SUN</button>
+          </div>
+        </div>
+        <div id="gallery"></div>
+      </section>
+      <section id="timetable" class="section dark">
+        <div class="section-head">
+          <h2>TIMETABLE</h2>
+          <div class="switch" role="group" aria-label="공연 날짜">
+            <button data-schedule="0" aria-pressed="true">09.11 SAT</button
+            ><button data-schedule="1" aria-pressed="false">09.12 SUN</button>
+          </div>
+        </div>
+        <div class="table-row">
+          <p>별을 눌러 내 시간표에 담으세요.</p>
+          <button class="my" data-my><i data-icon="star"></i> MY GRID <b data-count>0</b></button>
+        </div>
+        <div id="schedule"></div>
+      </section>
+      <section id="info" class="section">
+        <h2>INFO</h2>
+        <div class="faq">
+          <details open>
+            <summary>언제, 어디에서 열리나요?</summary>
+            <p>
+              2027년 9월 11일 토요일과 12일 일요일, 서울 난지한강공원에서 열립니다. 양일 모두 오후 2시에
+              입장을 시작하고 첫 공연은 오후 3시에 시작합니다.
+            </p>
+            <p>OFFGRID는 가상의 페스티벌입니다. 실제 공연이나 티켓 판매는 진행하지 않습니다.</p>
+          </details>
+          <details>
+            <summary>티켓은 어떻게 선택하나요?</summary>
+            <p>
+              토요일과 일요일 중 하루를 고르는 1일권, 주말 내내 입장하는 2일권이 있습니다. 한 번에
+              1~4매를 선택하고 시연용 티켓을 만들어 보세요. 실제 결제는 없습니다.
+            </p>
+            <button data-tickets>티켓 선택하기 <i data-icon="ne"></i></button>
+          </details>
+          <details>
+            <summary>내 시간표는 어떻게 만드나요?</summary>
+            <p>
+              라인업이나 타임테이블에서 별표를 누르세요. 선택한 공연은 MY GRID에 시간순으로 모입니다.
+              시간이 겹치는 공연은 알림을 보고 두 공연을 모두 남기거나 한 공연만 고를 수 있습니다.
+            </p>
+          </details>
+          <details>
+            <summary>공연 일정을 다른 기기에서 볼 수 있나요?</summary>
+            <p>
+              선택한 공연은 이 브라우저에만 저장됩니다. MY GRID에서 일정 파일을 내려받아 다른 기기의
+              캘린더로 가져올 수 있습니다. 일정은 한국 시간 기준입니다.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#top"><img src="./mark.svg" alt="" />OFFGRID®</a
+      ><small>© OFFGRID 2027　/　가상 페스티벌 디자인 프로젝트</small
+      ><a href="#top">BACK TO TOP <i data-icon="up"></i></a>
+    </footer>
+    <dialog aria-labelledby="title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
