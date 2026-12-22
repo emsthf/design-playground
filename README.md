@@ -100,6 +100,26 @@ npm ci
 npm run dev
 ```
 
+## 06 · WAVELENGTH 웨이브렝스
+
+주황색 재생 키를 누르면 드럼과 신스가 한 마디씩 반복되는 브라우저 전자악기입니다. 노브로 음색을 바꾸고 건반으로 화음을 연주해 16스텝 시퀀서에 녹음할 수 있습니다.
+
+[![WAVELENGTH의 은색 패널과 녹색 계기판, 드럼 시퀀서와 건반](projects/06-wavelength/preview/desktop.jpg)](projects/06-wavelength/README.md)
+
+[화면과 조작](projects/06-wavelength/README.md#화면과-조작) · [제작 스킬과 기술](projects/06-wavelength/README.md#사용한-스킬과-기술) · [Night Drive 듣기](projects/06-wavelength/preview/night-drive.wav) · [소스 코드](projects/06-wavelength/)
+
+React와 Web Audio로 소리를 합성하고 Canvas로 파형과 스펙트럼을 그립니다. 내 패턴은 브라우저에 저장하고 스테레오 WAV로 내보낼 수 있습니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [WAVELENGTH 미리보기](http://127.0.0.1:5178/)를 엽니다. 포트가 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/06-wavelength
+npm ci
+npm run dev
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
