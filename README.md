@@ -20,6 +20,26 @@ HTML, CSS, JavaScript로 구현했습니다. 향 노트와 용량을 확인하�
 python3 -m http.server 5173 --bind 127.0.0.1 --directory projects
 ```
 
+## 02 · Flowdesk 플로우데스크
+
+리빙 편집숍 모노하우스의 네 판매 채널을 관리하는 대시보드입니다. 매출 추이에서 날짜나 채널을 선택해 주문을 확인하고, 재고가 부족한 상품을 입고할 수 있습니다.
+
+[![Flowdesk의 매출 추이와 판매 채널 비중, 최근 주문 및 인기 상품](projects/02-flowdesk/preview/desktop.jpg)](projects/02-flowdesk/README.md)
+
+[화면과 조작](projects/02-flowdesk/README.md#화면과-조작) · [제작 스킬과 기술](projects/02-flowdesk/README.md#사용한-스킬과-기술) · [이미지 프롬프트](projects/02-flowdesk/IMAGE-PROMPTS.md) · [소스 코드](projects/02-flowdesk/)
+
+React, TypeScript, Vite로 구현했습니다. 가상 주문 1,428건을 바탕으로 기간별 지표를 계산합니다. 주문과 재고 변경은 브라우저에 저장합니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행하고 터미널에 표시된 [Flowdesk 미리보기](http://127.0.0.1:5174/) 주소를 엽니다.
+
+```sh
+cd projects/02-flowdesk
+npm ci
+npm run dev -- --port 5174
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
