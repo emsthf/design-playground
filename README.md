@@ -1,0 +1,27 @@
+# AI Design Lab
+
+주제를 바꿔 가며 AI로 만든 웹 디자인을 비교하는 실험 모음입니다. 각 프로젝트에는 실행 가능한 코드와 함께 화면 캡처, 사용한 스킬과 기술, 이미지 생성 프롬프트를 기록합니다.
+
+## 01 · ORVÉE 오르베
+
+니치 향수 세 가지를 빛과 색으로 구분한 반응형 브랜드 페이지입니다. 향을 바꾸면 같은 자리에 놓인 향수병 뒤로 호박빛 오후, 이슬 맺힌 무화과 숲, 붉은 장미가 차례로 나타납니다.
+
+[![ORVÉE 데스크톱 첫 화면. 호박빛 햇살 속 상탈 베일 향수병과 세 가지 향 선택 버튼](projects/01-orvee/preview/desktop.jpg)](projects/01-orvee/README.md)
+
+[화면과 조작](projects/01-orvee/README.md#화면과-조작) · [제작 스킬과 기술](projects/01-orvee/README.md#사용한-스킬과-기술) · [이미지 프롬프트](projects/01-orvee/IMAGE-PROMPTS.md) · [소스 코드](projects/01-orvee/)
+
+HTML, CSS, JavaScript로 구현했습니다. 향 노트와 용량을 확인하고 쇼핑백에 담아 모의 주문까지 진행할 수 있습니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [ORVÉE 미리보기](http://127.0.0.1:5173/01-orvee/)를 엽니다.
+
+```sh
+python3 -m http.server 5173 --bind 127.0.0.1 --directory projects
+```
+
+## 프로젝트 구성
+
+- 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
+- 프로젝트별 README에 실행 방법과 제작 과정을 적고, 대표 화면은 해당 프로젝트의 `preview/`에 저장합니다.
+- 새 프로젝트를 추가할 때는 이 문서에 대표 화면과 상세 README 링크를 함께 올립니다. Git 이력은 저장소 루트에서 관리합니다.
