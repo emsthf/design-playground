@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#07090e" />
+    <meta
+      name="description"
+      content="여덟 행성과 그곳을 찾아간 탐사선의 기록을 담은 인터랙티브 태양계 전시관"
+    />
+    <title>AETHER — 태양계 탐사</title>
+    <link rel="icon" href="./logo.svg" />
+    <link rel="preload" href="./5.webp" as="image" />
+  </head>
+  <body>
+    <div id="space">
+      <div id="sky"></div>
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div id="fallback" aria-hidden="true"><img src="./5.webp" alt="" /></div>
+      <canvas id="universe" aria-hidden="true"></canvas>
+    </div>
+    <header>
+      <button id="home" aria-label="AETHER 처음으로"><img src="./logo.svg" alt="" />AETHER</button>
+      <nav aria-label="전시실">
+        <button data-view="explore">행성 탐색</button>
+        <button data-view="system">태양계 지도</button>
+        <button data-view="missions">탐사 기록</button>
+      </nav>
+      <div class="settings">
+        <button id="sound" aria-label="배경음" aria-pressed="false">
+          <span id="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span
+          ><span id="sound-name">Sound off</span>
+        </button>
+        <b></b>
+        <button class="icon" id="full" data-icon="full" title="전체 화면"></button>
+        <button class="icon" id="about" data-icon="info" title="전시 안내"></button>
+      </div>
+    </header>
+    <main>
+      <div id="target" role="group" aria-label="행성 회전" tabindex="0"></div>
+      <section id="explore" aria-label="행성 탐색">
+        <article id="intro" aria-live="polite" aria-atomic="true"></article>
+        <div id="instruments">
+          <button class="icon" title="확대" data-icon="plus" id="closer"></button>
+          <button class="icon" title="축소" data-icon="minus" id="farther"></button>
+          <button class="icon" title="시점 초기화" data-icon="reset" id="reset"></button>
+        </div>
+        <div id="hint"><span data-icon="drag"></span>드래그하여 회전</div>
+      </section>
+      <section id="system" hidden aria-label="태양계 지도"></section>
+      <section id="missions" hidden aria-label="탐사 기록"></section>
+    </main>
+    <footer>
+      <button class="arrow" id="prev" data-icon="left" title="이전 행성"></button>
+      <div id="rail" aria-label="행성 선택" role="group"></div>
+      <button class="arrow" id="next" data-icon="right" title="다음 행성"></button>
+    </footer>
+    <dialog id="guide" aria-labelledby="guide-title"></dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
