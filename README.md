@@ -1,6 +1,6 @@
 # AI Design Lab
 
-주제를 바꿔 가며 AI로 만든 웹 디자인을 비교하는 실험 모음입니다. 각 프로젝트에는 실행 가능한 코드와 함께 화면 캡처, 사용한 스킬과 기술, 이미지 생성 프롬프트를 기록합니다.
+주제를 바꿔 가며 AI로 만든 웹 디자인을 비교하는 실험 모음입니다. 각 프로젝트에는 실행 가능한 코드와 함께 화면 캡처, 사용한 스킬과 기술, 이미지 출처나 생성 프롬프트를 기록합니다.
 
 ## 01 · ORVÉE 오르베
 
@@ -38,6 +38,26 @@ React, TypeScript, Vite로 구현했습니다. 가상 주문 1,428건을 바탕�
 cd projects/02-flowdesk
 npm ci
 npm run dev -- --port 5174
+```
+
+## 03 · AETHER 에테르
+
+토성의 고리에서 시작하는 3D 태양계 전시관입니다. 여덟 행성을 직접 돌려 보고, 궤도 지도에서 다음 행성을 고르거나 그곳을 방문한 탐사선의 기록을 읽을 수 있습니다.
+
+[![AETHER의 토성과 행성 선택 화면](projects/03-aether/preview/desktop.jpg)](projects/03-aether/README.md)
+
+[화면과 조작](projects/03-aether/README.md#화면과-조작) · [제작 스킬과 기술](projects/03-aether/README.md#사용한-스킬과-기술) · [이미지와 자료 출처](projects/03-aether/SOURCES.md) · [소스 코드](projects/03-aether/)
+
+Three.js와 GLSL로 행성의 표면과 대기, 고리의 그림자를 렌더링합니다. 배경음은 Web Audio로 합성하고, WebGL을 사용할 수 없는 환경에는 정지 이미지를 제공합니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [AETHER 미리보기](http://127.0.0.1:5175/)를 엽니다. 포트가 이미 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/03-aether
+npm ci
+npm run dev
 ```
 
 ## 프로젝트 구성
