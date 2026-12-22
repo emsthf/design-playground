@@ -1,2 +1,4 @@
-.taste-skill/
 .DS_Store
+.taste-skill/
+node_modules/
+/archives/
