@@ -140,6 +140,26 @@ npm ci
 npm run dev
 ```
 
+## 08 · FORMA
+
+모듈 소파를 조립하는 3D 디자인 스튜디오입니다. 카우치를 끌어 좌우를 바꾸고, 패브릭과 다리를 골라 나만의 조합을 저장합니다.
+
+[![FORMA의 모스 그린 소파와 원단 샘플](projects/08-forma/preview/desktop.jpg)](projects/08-forma/README.md)
+
+[화면과 조작](projects/08-forma/README.md#화면과-조작) · [제작 스킬과 기술](projects/08-forma/README.md#사용한-스킬과-기술) · [렌더링과 조립 방식](projects/08-forma/DESIGN.md) · [소스 코드](projects/08-forma/)
+
+React와 Three.js로 구현했습니다. 분해 슬라이더로 부품을 살펴보고, 조합에 따른 치수와 예상 가격을 확인한 뒤 현재 시점을 PNG로 내보낼 수 있습니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [FORMA 디자인 스튜디오](http://127.0.0.1:5180/)를 엽니다. 포트가 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/08-forma
+npm ci
+npm run dev
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
