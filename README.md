@@ -160,6 +160,26 @@ npm ci
 npm run dev
 ```
 
+## 09 · NIGHT SHIFT
+
+비 내리는 서울의 작은 편의점을 자정부터 아침 6시까지 운영하는 픽셀 게임입니다. 손님과 대화하고 거스름돈을 건네고, 새벽 배송을 정리하며 다음 날의 가게를 준비합니다.
+
+[![NIGHT SHIFT의 자정 풍경과 첫 손님](projects/09-night-shift/preview/desktop.png)](projects/09-night-shift/README.md)
+
+[첫 근무](projects/09-night-shift/README.md#첫-근무) · [화면](projects/09-night-shift/README.md#화면) · [제작 스킬과 기술](projects/09-night-shift/README.md#사용한-스킬과-기술) · [이미지 프롬프트](projects/09-night-shift/IMAGE-PROMPTS.md) · [소스 코드](projects/09-night-shift/)
+
+Canvas 2D로 캐릭터와 날씨를 그리고 Web Audio로 음악과 효과음을 합성합니다. 정산금으로 구매한 시설과 단골의 방문 기록은 다음 근무로 이어집니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [달밤 편의점](http://127.0.0.1:5181/)을 엽니다. 포트가 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/09-night-shift
+npm ci
+npm run dev
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.

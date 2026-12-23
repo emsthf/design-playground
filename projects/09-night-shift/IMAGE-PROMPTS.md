@@ -1,0 +1,17 @@
+# NIGHT SHIFT 이미지 제작 기록
+
+## 매장 배경
+
+- 도구는 imagegen입니다.
+- 결과물은 [midnight.png](public/art/midnight.png)입니다. 원본 크기는 1672 × 941입니다.
+- 캐릭터와 비, 게임 화면의 로고 및 조작부는 실행 중 코드로 그리므로 배경 생성에서 제외했습니다.
+
+### 입력한 프롬프트
+
+```text
+Generate a stunning, original, extraordinarily finely art-directed 16-bit PIXEL ART isometric game map BACKGROUND. Extra-wide 16:9 landscape composition, full bleed. High resolution yet very clearly hand-pixelled with crisp chunky stair-stepped pixel clusters, selective pixel dithering, strong confident dark outlines, tidy pixel edges, absolutely NO soft airbrushed illustration. Premium cozy detailed Japanese / Korean pixel indie simulation game.
+At NIGHT in rainy Seoul, an inviting, brightly luminous Korean convenience store as an open-roof isometric CUTAWAY DOLLHOUSE, on the corner of a moody wet midnight street. Orthographic isometric view looking down from above at 32 degrees. The entire playable convenience store occupies almost ALL of the frame from x=17% to x=94%, from y=10% to y=86% (place its center slightly RIGHT of center at 56% across and 47% down). It must be BIG. Clear readable isometric diamond floor, two full-height back walls in an upside down V, cut-away front walls at ankle height allowing an unobstructed view of the whole floor, NO ROOF. A prominent illuminated charming striped mint, cyan and coral pink fascia wrapping along the TOPS of both back walls, with a small glowing sign reading "24" and cute tiny crescent moon icon.
+Key to gameplay: the shop has bright pale warm cream checkered tile floor with plenty of clear walkable space for sprites, organized aisles. At the rear right wall a bank of tall luminous cyan glass-door fridges stocked with tiny colorful pixel drinks. The rear left wall has store windows, a steaming hot food machine, a little microwave, coffee machines and a poster. A distinct cashier's counter with an electronic cash register and a mint pixel screen, candy and small detailed items on the LEFT of the floor near the open front, empty cashier space behind. Two neat parallel short low standalone shelving racks of chips, ramen and colorful foods in middle and right side, with ample aisles around them. Low cut open front with a turquoise striped threshold entrance mat at the front right facing street. Lush potted plants on corners. Highly detailed products in organized rows, beautiful polished miniature scene, utterly cozy. No people or creatures, no chairs blocking the central space.
+All around the shop is an exquisitely detailed atmospheric deep blueberry-indigo and dark violet rainy cityscape. Blue tiled sidewalks, wet cobblestone asphalt with luminous long pink, cyan and gold neon reflections and zebra crossing lines in foreground bottom, a few vending machines, utility poles and drooping powerlines, shadowy blue rooftops, tiny lit windows, alleyways, flowering shrubs, neon pink signs at edges. Reflections and puddles, but NO falling rain streaks (rain will be added separately). Keep leftmost 18% especially dark and atmospheric, and keep upper corners dark blue. Gorgeous lighting contrast between light golden creamy interior and deeply saturated midnight blue violet world. Beautiful calm, peaceful, little living universe with immaculate pixel craftsmanship. No UI, no HUD, no title, no text except tiny shop signage, no watermark, no border. One unified fullscreen pixel game background, not a floating island.
+
+```
