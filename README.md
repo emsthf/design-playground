@@ -120,6 +120,26 @@ npm ci
 npm run dev
 ```
 
+## 07 · 달빛우체국
+
+달이 뜬 숲에서 여우 우체국장과 세 친구를 만나는 인터랙티브 그림책입니다. 친구에게 답장을 부치면 뒷이야기가 열리고, 숲으로 돌아갈 때마다 마중 나오는 얼굴이 늘어납니다.
+
+[![초승달이 뜬 숲속 우체국과 편지를 든 여우 여울](projects/07-moonlight/preview/desktop.jpg)](projects/07-moonlight/README.md)
+
+[화면과 조작](projects/07-moonlight/README.md#화면과-조작) · [제작 스킬과 기술](projects/07-moonlight/README.md#사용한-스킬과-기술) · [이미지 프롬프트](projects/07-moonlight/IMAGE-PROMPTS.md) · [소스 코드](projects/07-moonlight/)
+
+React와 Canvas로 숲과 편지를 구현하고 Web Audio로 배경 음악과 효과음을 합성했습니다. 편지를 쓰고 우표를 붙여 PNG 엽서로 저장할 수 있습니다.
+
+### 로컬 실행
+
+저장소 루트에서 아래 명령을 실행한 뒤 [달빛우체국 미리보기](http://127.0.0.1:5179/)를 엽니다. 포트가 사용 중이면 터미널에 표시된 주소를 확인하세요.
+
+```sh
+cd projects/07-moonlight
+npm ci
+npm run dev
+```
+
 ## 프로젝트 구성
 
 - 각 실험은 `projects/01-orvee/`처럼 번호와 이름을 붙인 폴더에 모읍니다.
