@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#141326" />
+    <meta
+      name="description"
+      content="비 내리는 서울의 작은 심야 편의점. 손님을 만나고 가게를 돌보며 아침 6시까지 근무하는 픽셀 게임."
+    />
+    <link rel="icon" href="./moon.svg" />
+    <link rel="preload" href="./art/midnight.png" as="image" />
+    <title>NIGHT SHIFT · 달밤 편의점</title>
+  </head>
+  <body>
+    <main id="game" aria-label="나이트 시프트 편의점">
+      <canvas
+        id="store"
+        tabindex="0"
+        aria-label="편의점 매장. 바닥을 클릭하거나 방향 키로 이동하고 스페이스 키로 상호작용하세요."
+      ></canvas>
+      <div class="hud">
+        <h1><canvas id="logo" width="172" height="92" aria-label="NIGHT SHIFT"></canvas></h1>
+        <section class="status frame" aria-label="근무 현황">
+          <div class="time">
+            <span id="weather"></span>
+            <div><b id="day"></b><strong id="clock"></strong></div>
+          </div>
+          <div class="timeline"><div></div></div>
+          <div class="stat"><span data-art="coin"></span>매출<b id="sales"></b></div>
+          <div class="stat"><span data-art="face"></span>손님<b id="served"></b></div>
+          <div class="stat"><span data-art="star"></span>평판<b id="rating"></b></div>
+        </section>
+        <nav class="tools" aria-label="게임 설정">
+          <button class="frame" id="audio" aria-label="소리 켜기"></button>
+          <button class="frame" id="speed" aria-label="게임 속도 변경"></button>
+          <button class="frame" id="help" aria-label="게임 방법" data-art="help"></button>
+          <button class="frame" id="pause" aria-label="일시정지" data-art="pause"></button>
+        </nav>
+        <button id="message" class="frame">
+          <canvas id="portrait" width="78" height="78"></canvas><span><b></b><span></span></span><i></i>
+        </button>
+        <nav class="actions" aria-label="근무 메뉴">
+          <button data-open="order" aria-label="계산대" class="frame">
+            <span data-art="pos"></span>계산대<em></em>
+          </button>
+          <button data-open="stock" class="frame"><span data-art="box"></span>재고</button>
+          <button data-open="tasks" aria-label="업무" class="frame">
+            <span data-art="list"></span>업무<em hidden></em>
+          </button>
+          <button data-open="diary" class="frame"><span data-art="book"></span>일지</button>
+        </nav>
+      </div>
+      <div id="hover" hidden></div>
+      <div id="notice" class="frame" hidden role="status"></div>
+      <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
